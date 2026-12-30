@@ -10,5 +10,11 @@
   },
   "homepage": "https://shiredc.co.uk/connect/",
   "repository": "https://github.com/wizd/shiredc-agent",
-  "keywords": ["product research", "ecommerce", "opportunities", "mcp"]
+  "keywords": [
+    "product research",
+    "ecommerce",
+    "opportunities",
+    "mcp"
+  ],
+  "license": "MIT"
 }

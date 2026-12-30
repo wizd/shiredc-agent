@@ -15,5 +15,6 @@
     "opportunities",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://shiredc.co.uk/trust/#privacy"
+  "privacyPolicyUrl": "https://shiredc.co.uk/trust/#privacy",
+  "license": "MIT"
 }

@@ -53,3 +53,7 @@ For other tools, add `https://shiredc.co.uk/mcp` as a Streamable HTTP server wit
 - `submit_need` sends what you type and your email address to Shire Data Center. The [privacy notice](https://shiredc.co.uk/trust/#privacy) explains how they are used.
 
 Questions: hello@shiredc.co.uk
+
+## License
+
+The plugin is under the [MIT License](LICENSE). It covers the files in this repository, not the content of the website.
