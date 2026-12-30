@@ -1,0 +1,16 @@
+{
+  "name": "shiredc",
+  "description": "Product opportunities with figures and sources, from Shire Data Center.",
+  "owner": {
+    "name": "Shire Data Center",
+    "email": "hello@shiredc.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "shiredc",
+      "source": "./plugins/shiredc",
+      "description": "Search unmet needs and product opportunities, compare them and name the sources.",
+      "category": "research"
+    }
+  ]
+}

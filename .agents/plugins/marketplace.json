@@ -1,0 +1,20 @@
+{
+  "name": "shiredc",
+  "interface": {
+    "displayName": "Shire Data Center"
+  },
+  "plugins": [
+    {
+      "name": "shiredc",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shiredc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    }
+  ]
+}

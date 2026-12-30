@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shiredc",
+  "version": "1.0.0",
+  "description": "Search unmet needs and product opportunities, compare them and name the sources.",
+  "author": {
+    "name": "Shire Data Center",
+    "email": "hello@shiredc.co.uk",
+    "url": "https://shiredc.co.uk/"
+  },
+  "homepage": "https://shiredc.co.uk/connect/",
+  "repository": "https://github.com/wizd/shiredc-agent",
+  "keywords": ["product research", "ecommerce", "opportunities", "mcp"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shiredc": {
+      "type": "http",
+      "url": "https://shiredc.co.uk/mcp"
+    }
+  }
+}
